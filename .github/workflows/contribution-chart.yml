@@ -5,34 +5,29 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate chart
-        uses: dturovskiy/deus-commit-chart@v1
+      - name: Generate contribution charts
+        uses: dturovskiy/deus-commit-chart@v1.5.3
         with:
           username: ${{ github.repository_owner }}
           token: ${{ github.token }}
           default-days: '365'
-          ranges: '365'
+          ranges: '30,90,365'
+          layout: spacious
+          output-dir: activity-dist
 
-      - name: List generated files
-        run: |
-          echo "=== 根目录 ==="
-          ls -la
-          echo "=== 查找所有 svg ==="
-          find . -name "*.svg" -not -path "./.git/*"
-
-      - name: Commit and push
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update contribution chart"
-          git push
+      - name: Publish charts to activity-assets branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: activity-assets
+          publish_dir: ./activity-dist
+          force_orphan: true

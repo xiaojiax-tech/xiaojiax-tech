@@ -93,48 +93,24 @@
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=xiaojiax-tech&show_icons=true&bg_color=FFFFFF&title_color=333333&text_color=555555&icon_color=333333&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=xiaojiax-tech&layout=compact&bg_color=FFFFFF&title_color=333333&text_color=555555&hide_border=true&langs_count=6)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xiaojiax-tech&theme=github" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xiaojiax-tech&theme=github" alt="Most Commit Language" />
 
 </div>
 
-<h2 align="center">📈 贡献活动</h2>
+<h2 align="center">📈 贡献与活跃度</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xiaojiax-tech/xiaojiax-tech/main/deus-commit-chart-dist/activity-365d.svg" alt="Contribution Chart" width="900" />
-
-</div>
-
-<h2 align="center">🐍 贡献贪吃蛇</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/xiaojiax-tech/xiaojiax-tech/output/github-snake.svg" alt="GitHub contribution snake" width="900" />
-
-</div>
-
----
-
-<h2 align="center">🌐 网站与项目</h2>
-
-<p align="center">这里预留 3 个位置，未来可以替换为你的个人网站、在线作品或部署中的项目。</p>
-
-<table align="center">
-  <tr>
-    <td width="33%" valign="top"><h3>🚧 Project One</h3><p>Coming soon · 一个值得期待的网站或项目。</p><p><code>Tech Stack</code></p><a href="https://your-site.example">访问网站</a> · <a href="https://github.com/xiaojiax-tech/project-one">查看源码</a></td>
-    <td width="33%" valign="top"><h3>🚧 Project Two</h3><p>Coming soon · 一个正在持续打磨的作品。</p><p><code>Tech Stack</code></p><a href="https://your-site.example">访问网站</a> · <a href="https://github.com/xiaojiax-tech/project-two">查看源码</a></td>
-    <td width="33%" valign="top"><h3>🚧 Project Three</h3><p>Coming soon · 下一段旅程即将开始。</p><p><code>Tech Stack</code></p><a href="https://your-site.example">访问网站</a> · <a href="https://github.com/xiaojiax-tech/project-three">查看源码</a></td>
-  </tr>
-</table>
-
-<h3 align="center">🔗 常用链接</h3>
-
-<div align="center">
-
-[![Personal Website](https://img.shields.io/badge/个人网站-Coming%20soon-333333?style=flat-square&logo=googlechrome&logoColor=white)](https://your-site.example)
-[![Live Project](https://img.shields.io/badge/在线项目-Coming%20soon-0969da?style=flat-square&logo=vercel&logoColor=white)](https://your-project.example)
-[![Source Code](https://img.shields.io/badge/项目源码-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/xiaojiax-tech)
+<img src="https://raw.githubusercontent.com/xiaojiax-tech/xiaojiax-tech/activity-assets/activity-365d.svg" alt="近一年贡献活动" width="860" />
+<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaojiax-tech/xiaojiax-tech/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xiaojiax-tech/xiaojiax-tech/output/github-snake.svg" />
+  <img alt="贡献贪吃蛇" src="https://raw.githubusercontent.com/xiaojiax-tech/xiaojiax-tech/output/github-snake.svg" width="860" />
+</picture>
+<br/>
+<sub>每一次提交，都会让这条蛇再长一节 🍎</sub>
 
 </div>
 
@@ -145,7 +121,6 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-xiaojiax--tech-181717?style=flat-square&logo=github)](https://github.com/xiaojiax-tech)
-[![Email](https://img.shields.io/badge/Email-联系我-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your@email.com)
 
 </div>
 
