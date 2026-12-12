@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "snapshotId": "c4965a83e365048948a4e82ad6182219c5a5c0befc93affddb9606f9196bd8b3",
+  "publicDataPolicy": "daily-aggregates-only-v1",
+  "generatedAt": "2026-12-12T12:34:16.720Z",
+  "source": "github",
+  "username": "xiaojiax-tech",
+  "sourceCommit": "c34200e70767f02a9056559fb5fe9a2cb90a71de",
+  "workflowRun": "48974768309",
+  "calendarDays": 365,
+  "rangeStart": "2025-12-13",
+  "rangeEnd": "2026-12-12",
+  "currentDayPartial": true,
+  "ranges": {
+    "30": {
+      "total": 13,
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-12"
+    },
+    "90": {
+      "total": 18,
+      "startDate": "2026-09-14",
+      "endDate": "2026-12-12"
+    },
+    "365": {
+      "total": 25,
+      "startDate": "2025-12-13",
+      "endDate": "2026-12-12"
+    }
+  },
+  "assets": {
+    "index.html": {
+      "bytes": 41204,
+      "sha256": "4614c7386ed384b70e5423004dc64e0519fa96e2045a31ef3396ba672db49767"
+    },
+    "activity-30d.svg": {
+      "bytes": 5139,
+      "sha256": "e21951990873f9be4b47a5eb6517060992797c86896996213aeeb629de9c8b64"
+    },
+    "activity-90d.svg": {
+      "bytes": 8040,
+      "sha256": "53d878b29e337c5fdcc8a43b1e6b1048bd24acf48cfd31a4c15b1f4d6b8c72be"
+    },
+    "activity-365d.svg": {
+      "bytes": 21258,
+      "sha256": "3c750db2a168f49ce514edc58b67d0a128236a80dca21d23d38c5976c44dd03a"
+    }
+  }
+}
